@@ -3,62 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website </title>
-</head>     
-  <script src="script.js"></script>
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
 
-    <header> 
-        <a href = "#" class = "logo"> Renuel </a>
+    <header>
+        <a href="#home" class="logo">Renuel</a>
 
         <nav>
-            <a href = "#" class = "active"> Home </a>
-            <a href = "#"> Education </a>
-            <a href = "#"> Skills </a>
-            <a href = "#"> Contact </a>
+            <a href="#home" class="active">Home</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
         </nav>
-
     </header>
 
-         <section class = "home">
-            <div class = "home - img">
-                <img src = "main.jpg" alt = "Renuel">
-                
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="RENUELPICTURE.jpg" alt="Renuel">
+        </div>
+
+        <div class="home-content">
+            <h1>Hi, I am <span>Renuel</span></h1>
+            <p>I am a student. I have a passion for creating beautiful and functional websites. I am always looking to learn new technologies and improve my skills.</p>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+
+</section>
+  <section id="education">
+        <h2>Education</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Cavite State University - Silang Campus</h3>
+                <p>Bachelor of Science in Information Technology / Computer Science</p>
+                <span class="badge">Present</span>
             </div>
-        <head>
-                 <meta charset="UTF-8">
-                 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-                 <title>Portfolio Website</title>
-                <link rel="stylesheet" href="style.css">
-          </head> 
+            <div class="card">
+                <h3>Senior High School & Junior High School</h3>
+                <p>Computer Systems Servicing</p>
+                <span class="badge">Graduate</span>
+            </div>
+        </div>
+    </section>
 
-            <div class = "home - content">
-                <h1> Hi, I am <span> Renuel </span> </h1>
-                <p> I am a student. I have a passion for creating beautiful and functional websites. I am always looking to learn new technologies and improve my skills. </p>
-                <a href = "#" class = "btn"> Contact Me </a>
-        </section>
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>PC Assembly & Disassembly</h3>
+                <p>Building, upgrading, and maintaining desktop computer hardware components safely.</p>
+            </div>
+            <div class="card">
+                <h3>Windows OS Installation</h3>
+                <p>Bootable USB creation, drive formatting, clean Windows installation, and driver setup.</p>
+            </div>
+            <div class="card">
+                <h3>Hardware Troubleshooting</h3>
+                <p>Diagnosing boot issues, component faults, and basic system optimization.</p>
+            </div>
+        </div>
+    </section>
 
-        <section id="education">
-  <h2>Education</h2>
-    
-        <p>Cavite State University Silang - Campus </p>
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Email</h3>
+                <p id="email-text">Renuelcernal21@gmail.com</p>
+                <button class="btn" id="copy-btn">Copy Email</button>
+            </div>
+            <div class="card">
+                <h3>GitHub</h3>
+                <p>github.com/renuelcernal21-beep</p>
+                <a href="https://github.com/renuelcernal21-beep" target="_blank" class="btn">Visit Profile</a>
+            </div>
+        </div>
+    </section>
 
-</section>
-
-<section id="skills">
-  <h2>Skills</h2>
-  <ul>
-    <li>PC Assembly &amp; Disassembly</li>
-    <li>Windows OS Installation &amp; Formatting</li>
-    <li>Basic Hardware Troubleshooting</li>
-  </ul>
-</section>
-
-<section id="contact">
-  <h2>Contact</h2>
-  <p>Email: Renuelcernal21@gmail.com</p>
-  <p>GitHub: github.com/renuelcernal21-beep</p>
-</section> 
-
+    <script src="script.js"></script>
 </body>
 </html>
+
